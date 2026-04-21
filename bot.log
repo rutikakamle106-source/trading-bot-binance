@@ -1,0 +1,18 @@
+2026-04-21 15:33:13,817 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 15:33:15,480 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-04-21 15:40:43,823 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 15:40:46,047 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-04-21 15:59:51,491 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 15:59:53,037 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-04-21 17:42:04,566 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 17:42:06,212 - ERROR - Error placing order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 17:50:09,431 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 17:50:11,015 - ERROR - Error placing order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 17:56:13,177 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 17:56:14,984 - ERROR - Error placing order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 18:17:12,171 - INFO - [MOCK] Placing order: BTCUSDT BUY MARKET
+2026-04-21 18:17:13,172 - INFO - [MOCK RESPONSE]: {'orderId': 446893, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 65708.94}
+2026-04-21 18:19:16,963 - INFO - Placing order: BTCUSDT SELL LIMIT
+2026-04-21 18:19:18,975 - ERROR - Error placing order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 18:21:41,941 - INFO - [MOCK] Placing order: BTCUSDT BUY STOP
+2026-04-21 18:21:42,941 - INFO - [MOCK RESPONSE]: {'orderId': 183051, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 61000.0}
